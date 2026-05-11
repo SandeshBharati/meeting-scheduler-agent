@@ -93,6 +93,4 @@ The agent has access to two main tools:
 - The system prevents overlapping meetings automatically
 - Message history is maintained for context-aware conversations
 
-## License
 
-This project is provided as-is for meeting scheduling purposes.
